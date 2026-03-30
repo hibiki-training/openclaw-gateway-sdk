@@ -1,0 +1,28 @@
+// Constants
+
+export const DEFAULT_GATEWAY_URL = 'ws://127.0.0.1:18789'
+
+export const PROTOCOL_VERSION = 3
+
+export const FRAME_TYPES = {
+  REQUEST: 'req',
+  RESPONSE: 'res',
+  EVENT: 'event',
+} as const
+
+export const ERROR_CODES = {
+  UNKNOWN: 'UNKNOWN',
+  UNAVAILABLE: 'UNAVAILABLE',
+  TIMEOUT: 'TIMEOUT',
+  NOT_CONNECTED: 'NOT_CONNECTED',
+  INVALID_PARAMS: 'INVALID_PARAMS',
+  UNAUTHORIZED: 'UNAUTHORIZED',
+  RATE_LIMITED: 'RATE_LIMITED',
+} as const
+
+export const DEFAULT_TIMEOUTS = {
+  REQUEST_MS: 30_000,
+  CONNECT_MS: 10_000,
+  RECONNECT_BASE_MS: 1_000,
+  MAX_RECONNECT_MS: 30_000,
+} as const
